@@ -3,7 +3,7 @@
 Последовательная генерация изображений в **Gemini** и **ChatGPT** для Windows x64.
 Интерфейс на русском и английском. Видео доступно в Gemini.
 
-[Скачать установщик 1.0.5](https://github.com/zapolskiewa-crypto/gemini-generator-releases/releases/latest)
+[Скачать установщик 1.0.6](https://github.com/zapolskiewa-crypto/gemini-generator-releases/releases/latest)
 
 Python устанавливать не нужно. Для генерации нужны Chrome, интернет и собственные аккаунты сервисов.
 
@@ -23,6 +23,13 @@ Python устанавливать не нужно. Для генерации н�
 Обновление с 1.0.1 предлагается после публикации подписанного манифеста. Если старая сборка выдаёт `Permission denied` при обновлении, закройте приложение и установите новую версию через Setup.exe вручную. Рабочая копия приложения должна быть закрыта перед установкой.
 
 Этот репозиторий предназначен для распространения релизов. Ключи покупателей и закрытые ключи подписи здесь не публикуются.
+
+
+## Version 1.0.6 — updater progress bar & restart UI
+
+Adds a download progress bar (`%` and MB), shows a topmost restart window while installing updates, launches the updated window normally instead of hidden, and cleans up temporary update archives. Also includes all `1.0.5` Gemini `Neon` fixes.
+
+Добавлено окно прогресса скачивания обновления (`%` и МБ), видимое окно перезапуска при установке, корректный запуск новой версии поверх окон и очистка временных файлов (включая все исправления `1.0.5` для Gemini `Neon`).
 
 
 ## Version 1.0.5 — Neon "Create image" tool & instant refusal retry
