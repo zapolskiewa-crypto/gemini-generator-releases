@@ -1,5 +1,5 @@
 {
-  "__version__": "1.0.4",
+  "__version__": "1.0.5",
   "__schema__": 2,
   "input_field": [
     "rich-textarea div[contenteditable='true']",
@@ -107,5 +107,24 @@
     "a[aria-label=\"New chat\"]",
     "button[aria-label=\"Новый чат\"]",
     "a[aria-label=\"Новый чат\"]"
+  ],
+  "image_tool_option": [
+    "gem-menu-item[role=\"menuitemcheckbox\"]:has(mat-icon[data-mat-icon-name=\"image_create\"])",
+    "gem-menu-item[role=\"menuitemcheckbox\"]:has(mat-icon[fonticon=\"image_create\"])",
+    "gem-menu-item[role=\"menuitemcheckbox\"]:has-text(\"Создание изображений\")",
+    "gem-menu-item[role=\"menuitemcheckbox\"]:has-text(\"Create image\")",
+    "gem-menu-item:has-text(\"Создание изображений\")",
+    "gem-menu-item:has-text(\"Create image\")",
+    "[role=\"menuitemcheckbox\"]:has-text(\"Создание изображений\")",
+    "[role=\"menuitemcheckbox\"]:has-text(\"Create image\")"
+  ],
+  "image_tool_active": [
+    "toolbox-drawer button:has(mat-icon[data-mat-icon-name=\"image_create\"])",
+    "toolbox-drawer [data-test-id*=\"deselect-drawer-item\"] button:has-text(\"Изображения\")",
+    "toolbox-drawer [data-test-id*=\"deselect-drawer-item\"] button:has-text(\"Image\")",
+    "toolbox-drawer button[aria-label*=\"Отменить выбор: Изображения\"]",
+    "toolbox-drawer button[aria-label*=\"Deselect\"]",
+    "toolbox-drawer button:has-text(\"Изображения\")",
+    "toolbox-drawer button:has-text(\"Image\")"
   ]
 }
