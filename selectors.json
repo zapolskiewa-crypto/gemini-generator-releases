@@ -1,5 +1,5 @@
 {
-  "__version__": "1.0.6",
+  "__version__": "1.0.7",
   "__schema__": 2,
   "input_field": [
     "rich-textarea div[contenteditable='true']",
@@ -43,13 +43,10 @@
   ],
   "loading": [
     "mat-progress-bar",
+    "mat-spinner",
     ".loading-indicator",
     ".thinking-indicator",
     ".typing-indicator",
-    "[aria-label*='loading']",
-    "[aria-label*='Generating']",
-    "[aria-label*='Загрузка']",
-    "[aria-label*='Генерация']",
     "message-loading"
   ],
   "stop_button": [
@@ -126,5 +123,35 @@
     "toolbox-drawer button[aria-label*=\"Deselect\"]",
     "toolbox-drawer button:has-text(\"Изображения\")",
     "toolbox-drawer button:has-text(\"Image\")"
+  ],
+  "retry_button": [
+    "regenerate-button button",
+    "[data-test-id=\"regenerate-button\"] button",
+    "button[data-test-id*=\"regenerate\"]",
+    "button:has(mat-icon[data-mat-icon-name=\"refresh\"])",
+    "button:has(mat-icon[fonticon=\"refresh\"])",
+    "button:has(mat-icon[data-mat-icon-name=\"redo\"])",
+    "button[aria-label*=\"Повторить\" i]",
+    "button[aria-label*=\"Попробовать снова\" i]",
+    "button[aria-label*=\"Создать ответ заново\" i]",
+    "button[aria-label*=\"Сгенерировать заново\" i]",
+    "button[aria-label*=\"Regenerate\" i]",
+    "button[aria-label*=\"Try again\" i]",
+    "button[aria-label*=\"Redo\" i]",
+    "button[aria-label*=\"Retry\" i]"
+  ],
+  "retry_menu_option": [
+    ".cdk-overlay-pane gem-menu-item[data-test-id=\"regenerate-option\"]:has(mat-icon[data-mat-icon-name=\"refresh\"])",
+    ".cdk-overlay-pane gem-menu-item[data-test-id=\"regenerate-option\"]:has(mat-icon[fonticon=\"refresh\"])",
+    ".cdk-overlay-pane gem-menu-item:has(mat-icon[data-mat-icon-name=\"refresh\"])",
+    ".cdk-overlay-pane gem-menu-item:has-text(\"Повторить\")",
+    ".cdk-overlay-pane gem-menu-item:has-text(\"Попробовать снова\")",
+    ".cdk-overlay-pane gem-menu-item:has-text(\"Сгенерировать заново\")",
+    ".cdk-overlay-pane gem-menu-item:has-text(\"Try again\")",
+    ".cdk-overlay-pane gem-menu-item:has-text(\"Regenerate\")",
+    ".cdk-overlay-pane [role=\"menuitem\"]:has-text(\"Повторить\")",
+    ".cdk-overlay-pane [role=\"menuitem\"]:has-text(\"Попробовать снова\")",
+    ".cdk-overlay-pane [role=\"menuitem\"]:has-text(\"Try again\")",
+    ".cdk-overlay-pane [role=\"menuitem\"]:has-text(\"Regenerate\")"
   ]
 }
