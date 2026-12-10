@@ -3,7 +3,7 @@
 Последовательная генерация изображений в **Gemini** и **ChatGPT** для Windows x64.
 Интерфейс на русском и английском. Видео доступно в Gemini.
 
-[Скачать установщик 1.0.7](https://github.com/zapolskiewa-crypto/gemini-generator-releases/releases/latest)
+[Скачать установщик 1.0.8](https://github.com/zapolskiewa-crypto/gemini-generator-releases/releases/latest)
 
 Python устанавливать не нужно. Для генерации нужны Chrome, интернет и собственные аккаунты сервисов.
 
@@ -23,6 +23,13 @@ Python устанавливать не нужно. Для генерации н�
 Обновление с 1.0.1 предлагается после публикации подписанного манифеста. Если старая сборка выдаёт `Permission denied` при обновлении, закройте приложение и установите новую версию через Setup.exe вручную. Рабочая копия приложения должна быть закрыта перед установкой.
 
 Этот репозиторий предназначен для распространения релизов. Ключи покупателей и закрытые ключи подписи здесь не публикуются.
+
+
+## Version 1.0.8 — Nano Banana 3 in-chat retry & error detection fix
+
+Fixes consecutive in-chat `🔄` retries when Gemini recreates a chat (resets the per-chat retry counter in each new chat), recognizes additional Nano Banana 3 soft-error responses (`I encountered an error doing what you asked. Could you try again?`, `I seem to be encountering an error...`), removes the 5-second delay on error/refusal exits, and waits cleanly through post-Stop shimmer placeholders.
+
+Исправлен повтор генерации в каждом новом чате (сброс счётчика повторов), добавлено распознавание новых фраз ошибок Nano Banana 3, убрана лишняя 5-секундная пауза при ошибке и улучшено ожидание мерцающего плейсхолдера картинки.
 
 
 ## Version 1.0.7 — Nano Banana 3 / December Gemini retry fix
