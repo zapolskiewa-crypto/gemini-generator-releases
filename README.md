@@ -3,7 +3,7 @@
 Последовательная генерация изображений в **Gemini** и **ChatGPT** для Windows x64.
 Интерфейс на русском и английском. Видео доступно в Gemini.
 
-[Скачать установщик 1.0.8](https://github.com/zapolskiewa-crypto/gemini-generator-releases/releases/latest)
+[Скачать установщик 1.0.9](https://github.com/zapolskiewa-crypto/gemini-generator-releases/releases/latest)
 
 Python устанавливать не нужно. Для генерации нужны Chrome, интернет и собственные аккаунты сервисов.
 
@@ -23,6 +23,13 @@ Python устанавливать не нужно. Для генерации н�
 Обновление с 1.0.1 предлагается после публикации подписанного манифеста. Если старая сборка выдаёт `Permission denied` при обновлении, закройте приложение и установите новую версию через Setup.exe вручную. Рабочая копия приложения должна быть закрыта перед установкой.
 
 Этот репозиторий предназначен для распространения релизов. Ключи покупателей и закрытые ключи подписи здесь не публикуются.
+
+
+## Version 1.0.9 — Gemini islands UI fix (December 21, 2026)
+
+Updates selectors and page interaction logic for the December 21, 2026 Gemini Web UI rewrite (`boq-bard-web/islands`), restores reference attachment confirmation and the «Create image» tool toggle, adds authenticated Playwright context download fallback (`=d` full-resolution converted losslessly to PNG), and increases Windows clipboard retry resilience.
+
+Исправлена работа после обновления интерфейса Gemini (`islands`, 21 декабря 2026): поле ввода, режим «Создание изображений», подтверждение референсов, определение ответа, кнопка «Стоп» и удаление чатов. Добавлено скачивание готовых изображений в полном разрешении (`=d` → PNG) через контекст браузера при блокировке canvas.
 
 
 ## Version 1.0.8 — Nano Banana 3 in-chat retry & error detection fix
