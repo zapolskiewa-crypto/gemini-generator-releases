@@ -1,7 +1,9 @@
 {
-  "__version__": "1.0.8",
+  "__version__": "1.0.9",
   "__schema__": 2,
   "input_field": [
+    "div[data-test-id='prompt-input'][contenteditable='true']",
+    "form div[data-test-id='prompt-input']",
     "rich-textarea div[contenteditable='true']",
     "div.ql-editor[contenteditable='true']",
     "div[contenteditable='true'][aria-label]",
@@ -10,6 +12,7 @@
     "textarea"
   ],
   "send_button": [
+    "button[data-test-id='send-button']",
     "button[aria-label='Send message']",
     "button[aria-label='Отправить сообщение']",
     "button[aria-label='Send']",
@@ -19,6 +22,11 @@
     "button[mat-icon-button] mat-icon[data-mat-icon-name='send']"
   ],
   "upload_trigger": [
+    "button[aria-label='Открыть меню ввода, чтобы выбрать инструменты и типы загрузки']",
+    "button[aria-label*='открыть меню ввода' i]",
+    "button[aria-label*='Open input menu' i]",
+    "button[aria-label*='upload menu' i]",
+    "button[aria-label*='choose tools' i]",
     "button[aria-label='Загрузка и инструменты']",
     "button[aria-label='Upload and tools']",
     "button[aria-label='Add image']",
@@ -35,6 +43,8 @@
     "input[type='file']"
   ],
   "response_container": [
+    "section[data-test-id='model-response']",
+    "[data-test-id='model-response']",
     "model-response",
     ".model-response-content",
     ".response-container",
@@ -50,6 +60,9 @@
     "message-loading"
   ],
   "stop_button": [
+    "button[data-test-id='stop-button']",
+    "button[aria-label='Остановить генерацию ответа']",
+    "button[aria-label='Stop generating response']",
     "button[aria-label='Остановить ответ']",
     "button[aria-label='Stop response']",
     "button[aria-label='Stop generating']",
@@ -60,6 +73,7 @@
     "button[aria-label='Стоп']"
   ],
   "chat_menu_trigger": [
+    "button[data-test-id=\"conversation-actions-menu-icon-button\"]",
     "button[aria-label=\"Открыть меню действий с чатом.\"]",
     "button[aria-label=\"Open conversation actions menu.\"]",
     "button[aria-label=\"Open conversation actions menu\"]",
@@ -85,12 +99,18 @@
     "mat-menu-item:has-text('Удалить')"
   ],
   "delete_confirm": [
+    "[role=\"dialog\"] button[data-test-id=\"confirm-button\"]:has-text(\"Удалить\")",
+    "[role=\"dialog\"] button[data-test-id=\"confirm-button\"]:has-text(\"Delete\")",
+    "[role=\"dialog\"] button[data-test-id=\"confirm-button\"]",
+    "[role=\"alertdialog\"] button[data-test-id=\"confirm-button\"]",
     "mat-dialog-container button:has-text(\"Удалить\")",
     "mat-dialog-container button:has-text(\"Delete\")",
     "[role=\"dialog\"] button:has-text(\"Удалить\")",
     "[role=\"dialog\"] button:has-text(\"Delete\")"
   ],
   "reference_composer": [
+    "form:has([data-test-id=\"prompt-input\"])",
+    "form:has([contenteditable=\"true\"][role=\"textbox\"])",
     "input-area-v2",
     "chat-input",
     ".input-area",
@@ -106,6 +126,7 @@
     "a[aria-label=\"Новый чат\"]"
   ],
   "image_tool_option": [
+    "[role=\"menuitemcheckbox\"]:has-text(\"image_create\")",
     "gem-menu-item[role=\"menuitemcheckbox\"]:has(mat-icon[data-mat-icon-name=\"image_create\"])",
     "gem-menu-item[role=\"menuitemcheckbox\"]:has(mat-icon[fonticon=\"image_create\"])",
     "gem-menu-item[role=\"menuitemcheckbox\"]:has-text(\"Создание изображений\")",
@@ -116,6 +137,12 @@
     "[role=\"menuitemcheckbox\"]:has-text(\"Create image\")"
   ],
   "image_tool_active": [
+    "form button[aria-label=\"Отменить выбор инструмента для создания изображений\"]",
+    "button[aria-label=\"Отменить выбор инструмента для создания изображений\"]",
+    "button[aria-label*=\"Отменить выбор инструмента\" i]",
+    "button[aria-label*=\"Deselect image\" i]",
+    "form button:has-text(\"Изображения\")",
+    "form button:has-text(\"Images\")",
     "toolbox-drawer button:has(mat-icon[data-mat-icon-name=\"image_create\"])",
     "toolbox-drawer [data-test-id*=\"deselect-drawer-item\"] button:has-text(\"Изображения\")",
     "toolbox-drawer [data-test-id*=\"deselect-drawer-item\"] button:has-text(\"Image\")",
@@ -141,6 +168,11 @@
     "button[aria-label*=\"Retry\" i]"
   ],
   "retry_menu_option": [
+    "[role=\"menu\"] [role=\"menuitem\"]:has-text(\"Повторить\")",
+    "[role=\"menu\"] [role=\"menuitem\"]:has-text(\"Попробовать снова\")",
+    "[role=\"menu\"] [role=\"menuitem\"]:has-text(\"Try again\")",
+    "[role=\"menu\"] [role=\"menuitem\"]:has-text(\"Regenerate\")",
+    "[role=\"menu\"] [role=\"menuitem\"]:has-text(\"Retry\")",
     ".cdk-overlay-pane gem-menu-item[data-test-id=\"regenerate-option\"]:has(mat-icon[data-mat-icon-name=\"refresh\"])",
     ".cdk-overlay-pane gem-menu-item[data-test-id=\"regenerate-option\"]:has(mat-icon[fonticon=\"refresh\"])",
     ".cdk-overlay-pane gem-menu-item:has(mat-icon[data-mat-icon-name=\"refresh\"])",
